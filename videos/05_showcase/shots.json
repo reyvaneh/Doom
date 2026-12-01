@@ -1,0 +1,90 @@
+[
+  {
+    "end": 10,
+    "source": "cards/opening.png"
+  },
+  {
+    "end": 25,
+    "source": "cards/collection.png"
+  },
+  {
+    "end": 35,
+    "source": "cards/slide335.png"
+  },
+  {
+    "end": 46,
+    "source": "cards/slide346.png"
+  },
+  {
+    "end": 56,
+    "source": "cards/slide356.png"
+  },
+  {
+    "end": 64,
+    "source": "tutorial.mp4"
+  },
+  {
+    "end": 76,
+    "source": "cards/memory76.png"
+  },
+  {
+    "end": 92,
+    "source": "cards/memory92.png"
+  },
+  {
+    "end": 101,
+    "source": "cards/map101.png"
+  },
+  {
+    "end": 111,
+    "source": "cards/mission111.png"
+  },
+  {
+    "end": 121,
+    "source": "fight.mp4"
+  },
+  {
+    "end": 128,
+    "source": "cards/fightquestion128.png"
+  },
+  {
+    "end": 136,
+    "source": "cards/dodge136.png"
+  },
+  {
+    "end": 143,
+    "source": "cards/bank143.png"
+  },
+  {
+    "end": 153,
+    "source": "cards/question153.png"
+  },
+  {
+    "end": 167,
+    "source": "cards/answer167.png"
+  },
+  {
+    "end": 178,
+    "source": "cards/before178.png"
+  },
+  {
+    "end": 185,
+    "source": "cards/before185.png"
+  },
+  {
+    "end": 194,
+    "source": "train.mp4"
+  },
+  {
+    "end": 203,
+    "source": "cards/after203.png"
+  },
+  {
+    "end": 213,
+    "source": "cards/route.png"
+  },
+  {
+    "end": 235,
+    "source": "cards/start-here.png"
+  }
+]

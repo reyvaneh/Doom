@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+  <resources>
+    <format id="f1" name="Showcase 900p24" frameDuration="1/24s" width="1600" height="900" colorSpace="1-1-1 (Rec. 709)" />
+    <format id="f2" frameDuration="1/24s" width="1280" height="720" colorSpace="1-1-1 (Rec. 709)" />
+    <asset id="r0" name="opening" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/opening.png" />
+    </asset>
+    <asset id="r1" name="collection" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/collection.png" />
+    </asset>
+    <asset id="r2" name="slide335" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/slide335.png" />
+    </asset>
+    <asset id="r3" name="slide346" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/slide346.png" />
+    </asset>
+    <asset id="r4" name="slide356" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/slide356.png" />
+    </asset>
+    <asset id="r5" name="tutorial" start="0s" format="f1" hasVideo="1" duration="8s">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/tutorial.mp4" />
+    </asset>
+    <asset id="r6" name="memory76" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/memory76.png" />
+    </asset>
+    <asset id="r7" name="memory92" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/memory92.png" />
+    </asset>
+    <asset id="r8" name="map101" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/map101.png" />
+    </asset>
+    <asset id="r9" name="mission111" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/mission111.png" />
+    </asset>
+    <asset id="r10" name="fight" start="0s" format="f2" hasVideo="1" duration="385/24s">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/fight.mp4" />
+    </asset>
+    <asset id="r11" name="fightquestion128" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/fightquestion128.png" />
+    </asset>
+    <asset id="r12" name="dodge136" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/dodge136.png" />
+    </asset>
+    <asset id="r13" name="bank143" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/bank143.png" />
+    </asset>
+    <asset id="r14" name="question153" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/question153.png" />
+    </asset>
+    <asset id="r15" name="answer167" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/answer167.png" />
+    </asset>
+    <asset id="r16" name="before178" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/before178.png" />
+    </asset>
+    <asset id="r17" name="before185" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/before185.png" />
+    </asset>
+    <asset id="r18" name="train" start="0s" format="f2" hasVideo="1" duration="219/24s">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/train.mp4" />
+    </asset>
+    <asset id="r19" name="after203" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/after203.png" />
+    </asset>
+    <asset id="r20" name="route" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/route.png" />
+    </asset>
+    <asset id="r21" name="start-here" start="0s" format="f1" hasVideo="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/cards/start-here.png" />
+    </asset>
+    <asset id="wav" name="tutorial" start="0s" hasAudio="1" duration="8s" audioSources="1" audioChannels="2">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/tutorial.wav" />
+    </asset>
+    <asset id="tick" name="click" start="0s" hasAudio="1" duration="2/24s" audioSources="1" audioChannels="1">
+      <media-rep kind="original-media" src="file:///D:/Dev/GH%20Projects/Doom/videos/05_showcase/assets/click.wav" />
+    </asset>
+  </resources>
+  <library>
+    <event name="Team DOOM">
+      <project name="Team DOOM Showcase">
+        <sequence format="f1" duration="235s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <asset-clip ref="r0" name="opening" start="0s" offset="0s" duration="10s" />
+            <asset-clip ref="r1" name="collection" start="0s" offset="10s" duration="15s" />
+            <asset-clip ref="r2" name="slide335" start="0s" offset="25s" duration="10s">
+              <asset-clip ref="tick" lane="-1" offset="0s" start="0s" duration="2/24s" audioRole="effects">
+                <adjust-volume amount="-5.19dB" />
+              </asset-clip>
+            </asset-clip>
+            <asset-clip ref="r3" name="slide346" start="0s" offset="35s" duration="11s" />
+            <asset-clip ref="r4" name="slide356" start="0s" offset="46s" duration="10s" />
+            <asset-clip ref="r5" name="tutorial" start="0s" offset="56s" duration="8s">
+              <asset-clip ref="wav" lane="-1" offset="0s" start="0s" duration="8s" audioRole="effects">
+                <adjust-volume amount="-1.72dB" />
+              </asset-clip>
+            </asset-clip>
+            <asset-clip ref="r6" name="memory76" start="0s" offset="64s" duration="12s" />
+            <asset-clip ref="r7" name="memory92" start="0s" offset="76s" duration="16s" />
+            <asset-clip ref="r8" name="map101" start="0s" offset="92s" duration="9s">
+              <asset-clip ref="tick" lane="-1" offset="0s" start="0s" duration="2/24s" audioRole="effects">
+                <adjust-volume amount="-5.19dB" />
+              </asset-clip>
+            </asset-clip>
+            <asset-clip ref="r9" name="mission111" start="0s" offset="101s" duration="10s" />
+            <asset-clip ref="r10" name="fight" start="0s" offset="111s" duration="10s" />
+            <asset-clip ref="r11" name="fightquestion128" start="0s" offset="121s" duration="7s" />
+            <asset-clip ref="r12" name="dodge136" start="0s" offset="128s" duration="8s">
+              <asset-clip ref="tick" lane="-1" offset="0s" start="0s" duration="2/24s" audioRole="effects">
+                <adjust-volume amount="-5.19dB" />
+              </asset-clip>
+            </asset-clip>
+            <asset-clip ref="r13" name="bank143" start="0s" offset="136s" duration="7s" />
+            <asset-clip ref="r14" name="question153" start="0s" offset="143s" duration="10s" />
+            <asset-clip ref="r15" name="answer167" start="0s" offset="153s" duration="14s">
+              <asset-clip ref="tick" lane="-1" offset="0s" start="0s" duration="2/24s" audioRole="effects">
+                <adjust-volume amount="-5.19dB" />
+              </asset-clip>
+            </asset-clip>
+            <asset-clip ref="r16" name="before178" start="0s" offset="167s" duration="11s" />
+            <asset-clip ref="r17" name="before185" start="0s" offset="178s" duration="7s" />
+            <asset-clip ref="r18" name="train" start="0s" offset="185s" duration="9s">
+              <asset-clip ref="tick" lane="-1" offset="2s" start="0s" duration="2/24s" audioRole="effects">
+                <adjust-volume amount="-5.19dB" />
+              </asset-clip>
+            </asset-clip>
+            <asset-clip ref="r19" name="after203" start="0s" offset="194s" duration="9s" />
+            <asset-clip ref="r20" name="route" start="0s" offset="203s" duration="10s" />
+            <asset-clip ref="r21" name="start-here" start="0s" offset="213s" duration="22s">
+              <asset-clip ref="tick" lane="-1" offset="0s" start="0s" duration="2/24s" audioRole="effects">
+                <adjust-volume amount="-5.19dB" />
+              </asset-clip>
+            </asset-clip>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>
