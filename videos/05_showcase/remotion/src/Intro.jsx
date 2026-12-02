@@ -131,9 +131,12 @@ function FileDemo(){
 
 export function Tutorial(){
   return <>
-    <Beat title="RAM and SSD animation" length={22.1}><FileDemo/></Beat>
-    <Beat title="Hardware tutorial excerpt" start={22.1} length={8}>
-      <AbsoluteFill><Film name="tutorial"/></AbsoluteFill>
+    <Beat title="RAM and SSD animation" length={19}><FileDemo/></Beat>
+    <Beat title="Same colours in the tutorial videos" start={19} length={4.5}>
+      <Surface chapter={2}>
+        <div style={{position:'absolute',left:80,top:117,width:1760,height:848,overflow:'hidden',borderRadius:16,boxShadow:'0 0 0 1px #59706870, 0 22px 60px #0007'}}><Film name="tutorial"/></div>
+        <Caption at={.3} text="Blue is storage, amber is memory, in every tutorial."/>
+      </Surface>
     </Beat>
   </>;
 }
